@@ -1,0 +1,1 @@
+Docker is a software container platform, that allows you to create containers and run containers. A container will pack together in a single unit everything that is required to make a piece of software to run.
